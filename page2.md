@@ -1,8 +1,11 @@
-`lands.members.NUMBER`
-Description: Set max members per land.
+`.name`
+`String`
+The name of the player. Works with offline players.
 
-`lands.roles.NUMBER`
-Description: Set max roles per land.
+`.uuid`
+`String`
+The UUID of the player. Works with offline players.
 
-`lands.areas.NUMBER`
-Description: Set max areas per land.
+`.entity`
+`Entity`
+The Entity of the player.
